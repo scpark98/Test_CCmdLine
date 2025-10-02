@@ -111,6 +111,7 @@ BOOL CTestCCmdLineDlg::OnInitDialog()
 	{
 		TRACE(_T("%s = %s\n"), param.first, param.second.m_strings[0]);
 	}
+
 	return TRUE;  // return TRUE  unless you set the focus to a control
 }
 
